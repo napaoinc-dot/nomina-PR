@@ -1,0 +1,6 @@
+{
+  "name": "Arsius - Sistema de Nómina PR",
+  "description": "Aplicación de nóminas estructurada según las leyes laborales vigentes de Puerto Rico, con cálculo de deducciones (FICA, SINOT, Hacienda), acumulación de licencias, roles de usuario y reportes de cumplimiento.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
